@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Hoja de Vida</title>
+
+<!-- CSS EXTERNO -->
+<link rel="stylesheet" href="estilos.css">
+
+<!-- CSS INTERNO -->
+<style>
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    width: 90%;
+    margin: auto;
+    border: 2px solid black;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* LADO IZQUIERDO (NEGRO) */
+.lateral {
+    width: 40%;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 20px;
+}
+
+/* LADO DERECHO (BLANCO) */
+.principal {
+    width: 60%;
+    background-color: white;
+    padding: 20px;
+}
+
+/* TITULOS */
+h1 {
+    color: darkblue;
+}
+
+h3 {
+    color: darkred;
+}
+
+/* PSEUDOCLASE */
+img:hover {
+    transform: scale(1.1);
+}
+
+/* PSEUDOELEMENTO */
+h1::after {
+    content: " ✔";
+    color: green;
+}
+
+</style>
+
+</head>
+
+<!-- ESTILO EN LÍNEA -->
+<body style="background-color: #e6e6e6;">
+
+<div class="contenedor">
+
+<table>
+
+<tr>
+
+<!-- COLUMNA IZQUIERDA -->
+<td class="lateral" valign="top">
+
+<center>
+<h2>HOJA DE VIDA</h2>
+
+<img src="foto.jpeg" width="150" style="border-radius:25px;">
+</center>
+
+<h3>CONTACTO</h3>
+
+<p>Teléfono: +57 3027474569</p>
+<p>Correo: torresjuancamilo918@gmail.com</p>
+<p>Identificación: 1072420908</p>
+<p>País: Colombia</p>
+<p>Departamento: Cundinamarca</p>
+<p>Ciudad: Girardot</p>
+
+<h3>REFERENCIAS</h3>
+
+<p>Oscar Forero - 3134603822</p>
+<p>Julián Almanza - 3052908253</p>
+
+</td>
+
+<!-- COLUMNA DERECHA -->
+<td class="principal" valign="top">
+
+<h1 id="nombre">JUAN CAMILO TORRES PARRA</h1>
+
+<p><strong>Profesión:</strong> Ingeniero de Software</p>
+
+<h3>PERFIL PROFESIONAL</h3>
+<p>
+Ingeniero de software con experiencia en desarrollo web, apasionado por la tecnología y la innovación.
+</p>
+
+<h3>FUNCIONES Y HABILIDADES</h3>
+<p>
+Desarrollo de aplicaciones web con HTML, CSS, JavaScript y frameworks.
+</p>
+
+<h3>EXPERIENCIA LABORAL</h3>
+
+<p><strong>Teleperformance:</strong> Soporte técnico (2024)</p>
+<p><strong>Universidad Manuela Beltrán:</strong> Biblioteca (2022-2023)</p>
+
+<h3>FORMACIÓN ACADÉMICA</h3>
+
+<p>Ingeniería de Software - Universidad de Cundinamarca</p>
+
+<h3>IDIOMAS</h3>
+
+<p>Español - Avanzado</p>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
